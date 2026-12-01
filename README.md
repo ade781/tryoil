@@ -4,7 +4,7 @@ Bot WhatsApp pribadi berbasis AI (Gemini) yang meniru gaya ketikan kamu berdasar
 
 ---
 
-## 1. Cara Mendapatkan Gemini API Key (Gratis)
+## 1. Cara Mendapatkan Gemini API Key (Gratis) tentu saja
 
 1. Buka [Google AI Studio](https://aistudio.google.com/) dan login menggunakan akun Google kamu.
 2. Klik **Get API key** di menu sebelah kiri (atau pojok kanan atas).
